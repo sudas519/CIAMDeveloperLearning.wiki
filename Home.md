@@ -8,7 +8,14 @@ Overview:
 The sample demonstrates how to protect a NodeJS application using IBM Verify SaaS and Passport library
 
 Prerequisites:
-Verify SaaS tenant
+Verify SaaS tenant. Register for a free trial tenant [here](https://www.ibm.com/account/reg/uk-en/signup?formid=urx-30041)
 NodeJS
+
+Setup
+Clone the repository 
+Update the tenant details under ...
+
+
+Code Execution
 
 
